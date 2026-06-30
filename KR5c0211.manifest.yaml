@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR5c0211/v1
+canonical_location: https://kanripo.org/bkk/KR5c0211/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 真武靈應護世消災滅罪寶懺
+  identifiers:
+    alt_id:
+    - DZ0814
+  date: '2015-08-29 00:54:28.042170'
+  source:
+    repository: kanripo
+    path: KR5c0211
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0211_000.yaml, hash: 'sha256:a16d17d27248cd17ee8c500da821e4af233fc2cdc63eb9c90f7c7d9403bf4f17'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0211_000.markers.yaml, hash: 'sha256:9cfded589b3398df8099b6848d8374c6e95e67ee19721ab064d3f4a91208a628'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0211_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 817
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:8de804e93a85af8cfdc509769270489349a598559d41c6491f9cc96ccf272303
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

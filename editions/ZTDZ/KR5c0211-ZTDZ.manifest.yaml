@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0211/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0211/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 真武靈應護世消災滅罪寶懺
+  date: '2015-08-29 00:54:28.042170'
+  source:
+    repository: kanripo
+    path: KR5c0211
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0211_000-ZTDZ.yaml, hash: 'sha256:3dca2dc5db536fd20c93a19758fd27a41c5f0c2d06e0e9a0eb363f840ed25905'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0211_000-ZTDZ.markers.yaml, hash: 'sha256:216bc284fe3c1ceb07dfeb6bf267a0c792f32d7b1175f13aab2c9f4fce18e03d'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0211_SJB_000-180352b
+    span:
+    - body
+    - 0
+    - 817
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:240f06c2f01a9e462444b77dbfb918fab7978b70e14cd8cf8d326b6daae61447
